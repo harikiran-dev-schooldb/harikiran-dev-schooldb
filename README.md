@@ -123,7 +123,7 @@ Ongoing work across internal admin utilities, dashboard visualization experiment
 
 - **Platform:** [schooldb.co.in](https://schooldb.co.in)
 - **GitHub:** [github.com/harikiran-dev-schooldb](https://github.com/harikiran-dev-schooldb)
-- **Founder / Partnerships:** [founder@schooldb.co.in](mailto:founder@schooldb.co.in)
+- **Founder / Partnerships:** [founder@schooldb.co.in](mailto:harikiran.dev@schooldb.co.in)
 - **Support:** [support@schooldb.co.in](mailto:support@schooldb.co.in)
 
 ---
