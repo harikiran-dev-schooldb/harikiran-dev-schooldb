@@ -14,7 +14,7 @@
 &nbsp;·&nbsp;
 <a href="https://github.com/harikiran-dev-schooldb"><strong>GitHub</strong></a>
 &nbsp;·&nbsp;
-<a href="mailto:founder@schooldb.co.in"><strong>founder@schooldb.co.in</strong></a>
+<a href="mailto:founder@schooldb.co.in"><strong>harikiran.dev@schooldb.co.in</strong></a>
 &nbsp;·&nbsp;
 <a href="mailto:support@schooldb.co.in"><strong>support@schooldb.co.in</strong></a>
 
